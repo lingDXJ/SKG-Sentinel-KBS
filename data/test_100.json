@@ -1,0 +1,702 @@
+[
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.525,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.523,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.523,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.521,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.521,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.52,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.52,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.52,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.52,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.519,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.519,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.519,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.518,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.517,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.517,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.517,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.516,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.516,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.516,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.515,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.515,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.514,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.514,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.513,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.513,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.513,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.512,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.512,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.512,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.511,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.511,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.51,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.51,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.51,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.509,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.509,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.508,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.508,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.508,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.508,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.507,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.507,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.507,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.506,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.506,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.505,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.505,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.505,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.505,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.505,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.504,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.504,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.504,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.504,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.503,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.503,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.503,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.503,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.503,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.503,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.502,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.502,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.502,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.502,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.502,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.502,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.502,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.502,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.502,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.502,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.5,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.5,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.5,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.5,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.5,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.499,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.499,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.499,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.499,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.499,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.499,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.499,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.498,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.498,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.498,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.498,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.497,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.497,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.497,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.497,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.496,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.495,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.495,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.495,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.495,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.495,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.494,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.494,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.494,
+    "label": null
+  },
+  {
+    "head": "文本",
+    "relation": "关注",
+    "tail": "价格",
+    "confidence": 0.494,
+    "label": null
+  }
+]

@@ -1,0 +1,3 @@
+{"head": "产品", "relation": "强化", "tail": "口味"}
+{"head": "行为", "relation": "导致", "tail": "回购"}
+{"head": "文本", "relation": "关注", "tail": "价格"}

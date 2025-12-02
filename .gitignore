@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+venv/
+
+# PyTorch & data
+*.pt
+*.pth
+*.bin
+*.h5
+*.zip
+*.tar.gz
+/combined.json          # 若>50 MB，放Release
+/models/best_model.pt   # 放Release
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter (若有)
+.ipynb_checkpoints/
